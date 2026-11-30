@@ -1,0 +1,30 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Backups
+*.backup
+*.bak
+
+# Datasets and downloaded source files
+ml/data/
+
+# Trained models and generated reports
+ml/models/
+ml/reports/
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
